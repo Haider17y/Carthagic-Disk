@@ -1,0 +1,6 @@
+{
+  "name": "Carthagic Disk",
+  "description": "Mediterranean-inspired offline music player with vinyl records, built-in equalizer, visualizers, and customizable lyrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
